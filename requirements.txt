@@ -1,0 +1,35 @@
+# Data Science Assignment - Requirements
+# Bitcoin Market Sentiment & Trader Performance Analysis
+
+# Core Data Science Libraries
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Statistical Analysis
+scipy==1.11.4
+statsmodels==0.14.1
+scikit-learn==1.3.2
+
+# Jupyter and Notebook Support
+jupyter==1.0.0
+ipykernel==6.27.1
+ipywidgets==8.1.1
+
+# Progress Bars
+tqdm==4.66.1
+
+# Data Quality
+missingno==0.5.2
+
+# Time Series Analysis
+prophet==1.1.5
+
+# Additional Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+

@@ -1,0 +1,48 @@
+BITCOIN TRADING STRATEGIES
+================================================================================
+
+Based on analysis of 211,000+ trades:
+
+1. Trade more during Extreme Greed periods (Avg PnL: $67.89)
+
+2. Focus on trading hours: 12, 7, 11
+
+3. Best trading day: Saturday (Avg PnL: $65.36)
+
+4. Risk Management: Set stop-loss at $252.19
+
+5. Optimal Position Size: Around $603.86
+
+
+================================================================================
+DETAILED INSIGHTS
+================================================================================
+
+PnL by Sentiment:
+                count   total_pnl  avg_pnl  median_pnl  std_pnl
+classification                                                 
+Extreme Fear    21400   739110.25    34.54         0.0  1136.06
+Extreme Greed   39992  2715171.31    67.89         0.0   766.83
+Fear            61837  3357155.44    54.29         0.0   935.36
+Greed           50303  2150129.27    42.74         0.0  1116.03
+Neutral         37686  1292920.68    34.31         0.0   517.12
+
+Best Trading Hours:
+      count        sum    mean  median
+hour                                  
+12     6950  911657.26  131.17     0.0
+7      8585  712784.33   83.03     0.0
+11     6150  472707.47   76.86     0.0
+10     6745  413788.81   61.35     0.0
+8      7848  462140.62   58.89     0.0
+
+Best Trading Days:
+           count         sum   mean  median
+day_name                                   
+Friday     29624  1489035.02  50.26     0.0
+Monday     34421  1758437.09  51.09     0.0
+Saturday   20425  1335062.33  65.36     0.0
+Sunday     20110  1064184.65  52.92     0.0
+Thursday   30439  1408735.80  46.28     0.0
+Tuesday    36469  1731385.81  47.48     0.0
+Wednesday  39736  1510118.24  38.00     0.0
